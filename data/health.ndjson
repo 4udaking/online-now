@@ -4663,3 +4663,4 @@
 {"slot": "2026-12-05T08:45:00Z", "start": "2026-12-05T08:49:53Z", "run": "47501080533", "event": "workflow_dispatch", "canary": "ok", "ok": 273, "stub": 0, "other": 7, "n": 280, "aborted": false, "end": "2026-12-05T08:58:00Z"}
 {"slot": "2026-12-05T09:00:00Z", "start": "2026-12-05T09:04:53Z", "run": "47502354339", "event": "workflow_dispatch", "canary": "ok", "ok": 273, "stub": 0, "other": 7, "n": 280, "aborted": false, "end": "2026-12-05T09:13:00Z"}
 {"slot": "2026-12-05T09:15:00Z", "start": "2026-12-05T09:19:50Z", "run": "47503675372", "event": "workflow_dispatch", "canary": "ok", "ok": 273, "stub": 0, "other": 7, "n": 280, "aborted": false, "end": "2026-12-05T09:28:00Z"}
+{"slot": "2026-12-05T09:30:00Z", "start": "2026-12-05T09:31:17Z", "run": "47504660127", "event": "schedule", "canary": "ok", "ok": 273, "stub": 0, "other": 7, "n": 280, "aborted": false, "end": "2026-12-05T09:42:59Z"}
